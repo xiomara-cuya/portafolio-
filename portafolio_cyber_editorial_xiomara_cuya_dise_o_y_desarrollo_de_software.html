@@ -1,0 +1,1338 @@
+<!-- ... existing code ... -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XIOMARA CUYA — Diseño y Desarrollo de Software (2do Ciclo) | Lima, Perú</title>
+
+    <!-- Google Fonts: Space Grotesk, Plus Jakarta Sans & JetBrains Mono -->
+<!-- ... existing code ... -->
+    <!-- PRELOADER ESTUDIO NOCTURNO -->
+    <div id="studioPreloader">
+        <div class="sticker-cyber bg-mint text-dark mb-3 tilt-left">LIMA, PERÚ • DISEÑO Y DESARROLLO DE SOFTWARE</div>
+        <h2 class="font-display display-5 fw-bold text-uppercase text-center mb-2 text-bone">XIOMARA CUYA</h2>
+        <p class="font-mono-tech small text-cyan-electric mb-4" id="preloaderText">Iniciando 2do Ciclo Dev Studio, UI/UX & Firestore DB...</p>
+        <div class="preloader-bar-wrap">
+            <div class="preloader-bar-fill" id="preloaderFill"></div>
+        </div>
+    </div>
+
+    <!-- CURSOR PERSONALIZADO -->
+<!-- ... existing code ... -->
+    <nav class="navbar navbar-expand-lg sticky-top navbar-cyber py-2">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center gap-2" href="#hero">
+                <div class="bg-mint text-dark font-display fw-bold d-flex align-items-center justify-content-center border border-2 border-dark" style="width: 44px; height: 44px; font-size: 1.2rem; box-shadow: 3px 3px 0px var(--digital-violet);">
+                    XC
+                </div>
+                <div class="lh-1">
+                    <span class="font-display fw-bold text-bone d-block fs-5">XIOMARA CUYA</span>
+                    <span class="font-mono-tech text-cyan-electric fw-bold" style="font-size: 0.68rem;">SOFTWARE DEV • 2DO CICLO</span>
+                </div>
+            </a>
+
+            <button class="navbar-toggler border-2 border-info rounded-0 bg-panel text-mint shadow-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileOffcanvas">
+<!-- ... existing code ... -->
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav mx-auto gap-1">
+                    <li class="nav-item"><a class="nav-link" href="#about">Sobre Mí</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#specialties">Especialidades</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#services">Lo Que Construyo</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#workshop">Taller 2do Ciclo</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#portfolio">Proyectos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#testimonials">Comunidad</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contacto</a></li>
+                </ul>
+
+                <div class="d-flex align-items-center gap-2 mt-2 mt-lg-0">
+                    <button type="button" class="btn btn-cyber btn-cyber-ghost btn-sm px-3 py-2" data-bs-toggle="modal" data-bs-target="#cvModal">
+                        <i class="fa-solid fa-file-arrow-down text-mint me-1"></i> Descargar CV
+                    </button>
+                    <button type="button" class="btn btn-cyber btn-cyber-cyan btn-sm px-3 py-2" data-bs-toggle="modal" data-bs-target="#adminDbModal">
+                        <i class="fa-solid fa-database me-1"></i> Studio DB
+                        <span id="navMsgCounter" class="badge bg-violet-digital text-white ms-1 rounded-0 d-none">0</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- OFFCANVAS MÓVIL -->
+    <div class="offcanvas offcanvas-end bg-obsidian text-bone border-start border-2 border-info" tabindex="-1" id="mobileOffcanvas">
+        <div class="offcanvas-header border-bottom border-2 border-slate-cyber bg-panel">
+            <h5 class="offcanvas-title font-display fw-bold text-mint">MENÚ // XIOMARA CUYA</h5>
+            <button type="button" class="btn-close btn-close-white shadow-none" data-bs-dismiss="offcanvas"></button>
+        </div>
+        <div class="offcanvas-body d-flex flex-column justify-content-between">
+            <ul class="nav flex-column gap-2 font-display fw-bold fs-4">
+                <li class="nav-item"><a class="nav-link text-bone" href="#about" data-bs-dismiss="offcanvas">01 // SOBRE MÍ</a></li>
+                <li class="nav-item"><a class="nav-link text-bone" href="#specialties" data-bs-dismiss="offcanvas">02 // ESPECIALIDADES</a></li>
+                <li class="nav-item"><a class="nav-link text-bone" href="#services" data-bs-dismiss="offcanvas">03 // LO QUE CONSTRUYO</a></li>
+                <li class="nav-item"><a class="nav-link text-mint" href="#workshop" data-bs-dismiss="offcanvas">04 // TALLER 2DO CICLO</a></li>
+                <li class="nav-item"><a class="nav-link text-bone" href="#portfolio" data-bs-dismiss="offcanvas">05 // PROYECTOS</a></li>
+                <li class="nav-item"><a class="nav-link text-bone" href="#testimonials" data-bs-dismiss="offcanvas">06 // COMUNIDAD</a></li>
+                <li class="nav-item"><a class="nav-link text-bone" href="#contact" data-bs-dismiss="offcanvas">07 // CONTACTO</a></li>
+            </ul>
+            <div class="d-grid gap-2 pt-3 border-top border-2 border-slate-cyber">
+<!-- ... existing code ... -->
+    <!-- =====================================================================
+         HERO CYBER-EDITORIAL + LABORATORIO INTERACTIVO EN VIVO
+         ===================================================================== -->
+    <section id="hero" class="py-5">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <!-- Izquierda -->
+                <div class="col-lg-7" data-aos="fade-right">
+                    <div class="d-flex flex-wrap align-items-center gap-2 mb-3">
+                        <span class="sticker-cyber bg-mint text-dark tilt-left">
+                            <span class="live-pulse bg-dark me-1"></span> Estudiante 2do Ciclo • Software Dev
+                        </span>
+                        <span class="sticker-cyber bg-violet-digital text-white tilt-right">
+                            <i class="fa-solid fa-location-dot me-1"></i> Lima, Perú • Disponible para Proyectos
+                        </span>
+                    </div>
+
+                    <h1 class="font-display display-3 fw-bold text-bone lh-1 mb-3">
+                        HOLA, SOY <span class="bg-cyan-electric text-dark px-2 border border-2 border-dark d-inline-block" style="box-shadow: 5px 5px 0px var(--digital-violet);">XIOMARA CUYA</span>.
+                    </h1>
+
+                    <h2 class="font-display h2 fw-bold text-mint mb-3">
+                        Diseño y Desarrollo de Software — 2do Ciclo.
+                    </h2>
+
+                    <p class="fs-5 text-bone fw-normal lh-base mb-4 bg-panel p-3 border border-2 border-slate-cyber" style="box-shadow: 5px 5px 0px var(--neon-mint);">
+                        Soy estudiante de <strong class="text-cyan-electric">Diseño y Desarrollo de Software (2do Ciclo)</strong> en <strong class="text-mint">Lima, Perú</strong>. Apasionada por construir interfaces web modernas, resolver retos de lógica y algoritmos, prototipar experiencias UI/UX y conectar aplicaciones con bases de datos reales.
+                    </p>
+
+                    <!-- Stickers de Herramientas -->
+                    <div class="d-flex flex-wrap gap-2 mb-4">
+                        <span class="sticker-cyber bg-panel-alt text-bone border-slate-cyber"><i class="fa-brands fa-html5 text-mint me-1"></i> HTML5 / CSS3 / Bootstrap</span>
+                        <span class="sticker-cyber bg-panel-alt text-bone border-slate-cyber"><i class="fa-brands fa-js text-cyan-electric me-1"></i> JavaScript Interactivo</span>
+                        <span class="sticker-cyber bg-panel-alt text-bone border-slate-cyber"><i class="fa-solid fa-pen-nib text-violet-digital me-1"></i> Diseño UI/UX & Figma</span>
+                        <span class="sticker-cyber bg-panel-alt text-bone border-slate-cyber"><i class="fa-solid fa-code-branch text-mint me-1"></i> Lógica & POO (Java / Python)</span>
+                        <span class="sticker-cyber bg-panel-alt text-bone border-slate-cyber"><i class="fa-solid fa-database text-cyan-electric me-1"></i> Bases de Datos SQL / NoSQL</span>
+                    </div>
+
+                    <div class="d-flex flex-wrap gap-3">
+                        <a href="#portfolio" class="btn btn-cyber btn-cyber-mint px-4 py-3">
+                            Explorar Proyectos <i class="fa-solid fa-arrow-down ms-2"></i>
+                        </a>
+                        <a href="#contact" class="btn btn-cyber btn-cyber-violet px-4 py-3">
+                            <i class="fa-solid fa-handshake me-2"></i>Conectar / Colaborar
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Derecha: Ventana Interactiva XIOMARA_CUYA_DEV.EXE -->
+                <div class="col-lg-5" data-aos="fade-left">
+                    <div class="lab-window">
+                        <div class="lab-header d-flex justify-content-between align-items-center">
+                            <div class="d-flex align-items-center gap-1">
+                                <span class="window-dot bg-mint"></span>
+                                <span class="window-dot bg-cyan-electric"></span>
+                                <span class="window-dot bg-violet-digital"></span>
+                                <span class="font-mono-tech fw-bold ms-2 text-bone" style="font-size: 0.72rem;">XIOMARA_CUYA_DEV.EXE</span>
+                            </div>
+                            <span class="badge bg-mint text-dark font-mono-tech rounded-0" id="dbLiveTag">2DO CICLO • LIVE</span>
+                        </div>
+
+                        <!-- Selector de Modo Interactivo en el Canvas -->
+                        <div class="p-2 bg-obsidian border-bottom border-2 border-slate-cyber d-flex justify-content-between align-items-center flex-wrap gap-1">
+                            <span class="font-mono-tech fw-bold text-cyan-electric" style="font-size: 0.7rem;">MODO CANVAS:</span>
+                            <div class="d-flex gap-1">
+                                <button type="button" class="lab-mode-btn active" data-lab-mode="cad3d">3D MESH</button>
+                                <button type="button" class="lab-mode-btn" data-lab-mode="webcode">WEB CODE</button>
+                                <button type="button" class="lab-mode-btn" data-lab-mode="pixelgame">PIXEL GAME</button>
+                            </div>
+                        </div>
+
+                        <!-- Canvas Interactivo en Tiempo Real -->
+                        <div class="position-relative">
+                            <canvas id="heroInteractiveCanvas"></canvas>
+                            <div class="position-absolute bottom-0 start-0 end-0 p-2 d-flex justify-content-between align-items-center pointer-events-none" style="background: rgba(9, 11, 16, 0.82);">
+                                <span class="font-mono-tech text-mint" style="font-size: 0.7rem;" id="canvasHintText">
+                                    <i class="fa-solid fa-cube me-1"></i> Mueve el mouse para rotar la malla geométrica 3D
+                                </span>
+                                <span class="font-mono-tech text-muted-cyber" style="font-size: 0.68rem;">60 FPS</span>
+                            </div>
+                        </div>
+
+                        <!-- Pie de Ficha -->
+                        <div class="p-3 bg-panel-alt text-bone border-top border-2 border-slate-cyber">
+                            <div class="row text-center g-2 font-mono-tech small">
+                                <div class="col-4 border-end border-2 border-slate-cyber">
+                                    <div class="fw-bold text-cyan-electric">CARRERA</div>
+                                    <div class="fw-bold" style="font-size: 0.74rem;">Software Dev</div>
+                                </div>
+                                <div class="col-4 border-end border-2 border-slate-cyber">
+                                    <div class="fw-bold text-mint">NIVEL ACTUAL</div>
+                                    <div class="fw-bold" style="font-size: 0.74rem;">2do Ciclo • Lima</div>
+                                </div>
+                                <div class="col-4">
+                                    <div class="fw-bold text-violet-digital">BASE DATOS</div>
+                                    <div class="fw-bold" style="font-size: 0.74rem;" id="heroDbState">En Línea</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         CINTAS MARQUESINA DOBLES CRUZADAS
+         ===================================================================== -->
+    <div class="my-4">
+        <div class="marquee-strip bg-panel-alt text-mint font-display fw-bold fs-4">
+            <div class="marquee-track">
+                <span class="mx-4">★ XIOMARA CUYA — DISEÑO Y DESARROLLO DE SOFTWARE</span>
+                <span class="mx-4 text-bone">★ ESTUDIANTE DE 2DO CICLO • LIMA, PERÚ</span>
+                <span class="mx-4 text-cyan-electric">★ DESARROLLO WEB FRONTEND & BOOTSTRAP 5</span>
+                <span class="mx-4 text-violet-digital">★ DISEÑO UI/UX & PROTOTIPADO EN FIGMA</span>
+                <span class="mx-4 text-bone">★ LÓGICA DE PROGRAMACIÓN & BASES DE DATOS</span>
+                <span class="mx-4">★ CÓDIGO LIMPIO Y CREATIVIDAD DIGITAL</span>
+                <!-- Duplicado bucle infinito -->
+                <span class="mx-4">★ XIOMARA CUYA — DISEÑO Y DESARROLLO DE SOFTWARE</span>
+                <span class="mx-4 text-bone">★ ESTUDIANTE DE 2DO CICLO • LIMA, PERÚ</span>
+                <span class="mx-4 text-cyan-electric">★ DESARROLLO WEB FRONTEND & BOOTSTRAP 5</span>
+                <span class="mx-4 text-violet-digital">★ DISEÑO UI/UX & PROTOTIPADO EN FIGMA</span>
+                <span class="mx-4 text-bone">★ LÓGICA DE PROGRAMACIÓN & BASES DE DATOS</span>
+                <span class="mx-4">★ CÓDIGO LIMPIO Y CREATIVIDAD DIGITAL</span>
+            </div>
+        </div>
+        <div class="marquee-strip bg-mint text-dark font-mono-tech fw-bold fs-6 border-top-0">
+            <div class="marquee-track-reverse">
+                <span class="mx-4">[ HTML5 + CSS3 + BOOTSTRAP 5 + JAVASCRIPT + FIRESTORE DB ]</span>
+                <span class="mx-4">[ FIGMA UI/UX • WIREFRAMES • DESIGN SYSTEMS ]</span>
+                <span class="mx-4">[ ALGORITMOS • JAVA • PYTHON • POO ]</span>
+                <span class="mx-4">[ MODELADO ENTIDAD-RELACIÓN • SQL • MYSQL • LIMA, PERÚ ]</span>
+                <span class="mx-4">[ HTML5 + CSS3 + BOOTSTRAP 5 + JAVASCRIPT + FIRESTORE DB ]</span>
+                <span class="mx-4">[ FIGMA UI/UX • WIREFRAMES • DESIGN SYSTEMS ]</span>
+                <span class="mx-4">[ ALGORITMOS • JAVA • PYTHON • POO ]</span>
+                <span class="mx-4">[ MODELADO ENTIDAD-RELACIÓN • SQL • MYSQL • LIMA, PERÚ ]</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- =====================================================================
+         01 / SOBRE MÍ & TRAYECTORIA ACADÉMICA
+         ===================================================================== -->
+    <section id="about" class="py-5">
+        <div class="container">
+            <div class="cyber-panel p-4 p-md-5" data-aos="fade-up">
+                <div class="row g-4 align-items-center">
+                    <div class="col-lg-4">
+                        <span class="sticker-cyber bg-cyan-electric text-dark mb-3 tilt-left">01 // SOBRE MÍ • 2DO CICLO</span>
+                        <h2 class="font-display display-6 fw-bold text-bone mb-3">
+                            CÓDIGO CREATIVO Y APRENDIZAJE CONTINUO
+                        </h2>
+                        <!-- GIF Animado de Desarrollo & Código -->
+                        <div class="border border-2 border-info overflow-hidden mb-3" style="box-shadow: 5px 5px 0px var(--digital-violet);">
+                            <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbW50bW45a2F1OGd2OXZ3eXR2cWN2eGx5dGJwM3l1Y2R6ZnN4cGZ4eCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/qgQUggAC3Pfv687qPC/giphy.gif"
+                                 onerror="this.src='https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=600&q=80'"
+                                 alt="Animación Desarrollo y Código Xiomara Cuya"
+                                 class="w-100 d-block"
+                                 style="height: 190px; object-fit: cover;">
+                        </div>
+                        <p class="small text-muted-cyber fw-medium mb-0">
+                            Cursando actualmente el <strong class="text-bone">2do ciclo de Diseño y Desarrollo de Software</strong> en <strong class="text-mint">Lima, Perú</strong>, transformando ideas en interfaces web dinámicas y soluciones estructuradas.
+                        </p>
+                    </div>
+
+                    <div class="col-lg-8 ps-lg-4">
+                        <div class="bg-panel-alt border border-2 border-slate-cyber p-4 mb-4" style="box-shadow: 5px 5px 0px var(--neon-mint);">
+                            <p class="fs-5 text-bone lh-base mb-0">
+                                Mi enfoque en el <strong class="text-mint">Diseño y Desarrollo de Software</strong> une dos mundos esenciales: la precisión lógica de la programación y la sensibilidad visual del diseño de experiencia de usuario (UI/UX). En este <strong class="text-cyan-electric">2do ciclo</strong> construyo proyectos web responsivos, diseño bases de datos relacionales y desarrollo aplicaciones interactivas que demuestran atención al detalle y ganas de seguir creciendo profesionalmente.
+                            </p>
+                        </div>
+
+                        <!-- 3 Estadísticas acordes a 2do ciclo -->
+                        <div class="row g-3" id="statsSection">
+                            <div class="col-md-4">
+                                <div class="p-3 bg-panel-alt border border-2 border-success text-center" style="box-shadow: 4px 4px 0px var(--neon-mint);">
+                                    <div class="font-display fw-bold display-6 text-mint">
+                                        <span class="stat-counter" data-target="2">0</span>do Ciclo
+                                    </div>
+                                    <div class="font-mono-tech small text-bone">Diseño y Desarrollo de Software</div>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="p-3 bg-panel-alt border border-2 border-info text-center" style="box-shadow: 4px 4px 0px var(--electric-cyan);">
+                                    <div class="font-display fw-bold display-6 text-cyan-electric">
+                                        +<span class="stat-counter" data-target="12">0</span>
+                                    </div>
+                                    <div class="font-mono-tech small text-bone">Proyectos Académicos & Web</div>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="p-3 bg-panel-alt border border-2 border-primary text-center" style="box-shadow: 4px 4px 0px var(--digital-violet);">
+                                    <div class="font-display fw-bold display-6 text-violet-digital">
+                                        <span class="stat-counter" data-target="100">0</span>%
+                                    </div>
+                                    <div class="font-mono-tech small text-bone">Enfoque Práctico & UI/UX</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         02 / LAS 4 ESPECIALIDADES DE FORMACIÓN (2DO CICLO)
+         ===================================================================== -->
+    <section id="specialties" class="py-5">
+        <div class="container">
+            <div class="d-flex flex-wrap justify-content-between align-items-end mb-5" data-aos="fade-up">
+                <div>
+                    <span class="sticker-cyber bg-mint text-dark mb-2 tilt-left">02 // STACK & COMPETENCIAS</span>
+                    <h2 class="font-display display-5 fw-bold text-bone mb-0">MIS 4 PILARES EN DESARROLLO DE SOFTWARE</h2>
+                </div>
+                <span class="font-mono-tech fw-bold text-cyan-electric">2DO CICLO • CÓDIGO + DISEÑO</span>
+            </div>
+
+            <div class="row g-4">
+                <!-- Especialidad 1 -->
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="50">
+                    <div class="cyber-panel cyber-panel-hover h-100 p-4 d-flex flex-column justify-content-between">
+                        <div>
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <div class="bg-cyan-electric text-dark border border-2 border-dark d-flex align-items-center justify-content-center fs-4" style="width: 52px; height: 52px; box-shadow: 3px 3px 0px #000;">
+                                    <i class="fa-solid fa-code"></i>
+                                </div>
+                                <span class="font-mono-tech fw-bold fs-4 text-muted-cyber">01</span>
+                            </div>
+                            <h3 class="font-display h4 fw-bold text-bone mb-2">Desarrollo Web Frontend</h3>
+                            <p class="small text-muted-cyber">
+                                Maquetación semántica, diseño responsivo adaptable a móviles y escritorio, animaciones CSS e interactividad dinámica con JavaScript.
+                            </p>
+                        </div>
+                        <div class="pt-3 mt-3 border-top border-2 border-slate-cyber">
+                            <span class="badge bg-obsidian text-cyan-electric border border-secondary font-mono-tech rounded-0">HTML5 / CSS3 / Bootstrap / JS</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Especialidad 2 -->
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="120">
+                    <div class="cyber-panel cyber-panel-hover h-100 p-4 d-flex flex-column justify-content-between">
+                        <div>
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <div class="bg-mint text-dark border border-2 border-dark d-flex align-items-center justify-content-center fs-4" style="width: 52px; height: 52px; box-shadow: 3px 3px 0px #000;">
+                                    <i class="fa-solid fa-diagram-project"></i>
+                                </div>
+                                <span class="font-mono-tech fw-bold fs-4 text-muted-cyber">02</span>
+                            </div>
+                            <h3 class="font-display h4 fw-bold text-bone mb-2">Lógica & Programación</h3>
+                            <p class="small text-muted-cyber">
+                                Diseño de algoritmos eficientes, estructuras de control, programación orientada a objetos (POO) y resolución estructurada de problemas.
+                            </p>
+                        </div>
+                        <div class="pt-3 mt-3 border-top border-2 border-slate-cyber">
+                            <span class="badge bg-obsidian text-mint border border-secondary font-mono-tech rounded-0">Java / Python / POO</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Especialidad 3 -->
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="190">
+                    <div class="cyber-panel cyber-panel-hover h-100 p-4 d-flex flex-column justify-content-between">
+                        <div>
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <div class="bg-violet-digital text-white border border-2 border-dark d-flex align-items-center justify-content-center fs-4" style="width: 52px; height: 52px; box-shadow: 3px 3px 0px #000;">
+                                    <i class="fa-solid fa-pen-ruler"></i>
+                                </div>
+                                <span class="font-mono-tech fw-bold fs-4 text-muted-cyber">03</span>
+                            </div>
+                            <h3 class="font-display h4 fw-bold text-bone mb-2">Diseño UI/UX & Prototipado</h3>
+                            <p class="small text-muted-cyber">
+                                Creación de wireframes, flujos de navegación centrados en el usuario, paletas de alto contraste y prototipos navegables.
+                            </p>
+                        </div>
+                        <div class="pt-3 mt-3 border-top border-2 border-slate-cyber">
+                            <span class="badge bg-obsidian text-violet-digital border border-secondary font-mono-tech rounded-0">Figma / Adobe / UI Systems</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Especialidad 4 -->
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="260">
+                    <div class="cyber-panel cyber-panel-hover h-100 p-4 d-flex flex-column justify-content-between">
+                        <div>
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <div class="bg-panel-alt text-mint border border-2 border-info d-flex align-items-center justify-content-center fs-4" style="width: 52px; height: 52px; box-shadow: 3px 3px 0px var(--electric-cyan);">
+                                    <i class="fa-solid fa-database"></i>
+                                </div>
+                                <span class="font-mono-tech fw-bold fs-4 text-muted-cyber">04</span>
+                            </div>
+                            <h3 class="font-display h4 fw-bold text-bone mb-2">Bases de Datos & Modelado</h3>
+                            <p class="small text-muted-cyber">
+                                Modelado Entidad-Relación (DER), normalización de tablas, consultas SQL y almacenamiento dinámico en la nube con Firestore.
+                            </p>
+                        </div>
+                        <div class="pt-3 mt-3 border-top border-2 border-slate-cyber">
+                            <span class="badge bg-obsidian text-bone border border-secondary font-mono-tech rounded-0">SQL / MySQL / Firebase</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         03 / LO QUE CONSTRUYO (SOLUCIONES & APORTES)
+         ===================================================================== -->
+    <section id="services" class="py-5">
+        <div class="container">
+            <div class="row align-items-end mb-5" data-aos="fade-up">
+                <div class="col-lg-8">
+                    <span class="sticker-cyber bg-violet-digital text-white mb-2 tilt-right">03 // SOLUCIONES DIGITALES</span>
+                    <h2 class="font-display display-5 fw-bold text-bone mb-0">LO QUE DISEÑO Y DESARROLLO</h2>
+                </div>
+                <div class="col-lg-4 text-lg-end mt-2 mt-lg-0">
+                    <p class="small fw-medium text-muted-cyber mb-0">
+                        Proyectos web, interfaces modernas y prototipos funcionales desarrollados con dedicación y buenas prácticas.
+                    </p>
+                </div>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="50">
+                    <div class="cyber-panel cyber-panel-hover p-4 h-100">
+                        <div class="sticker-cyber bg-cyan-electric text-dark mb-3"><i class="fa-solid fa-laptop-code me-1"></i> LANDING & WEB</div>
+                        <h3 class="font-display h4 fw-bold text-bone">Sitios Web Responsivos</h3>
+                        <p class="small text-muted-cyber mb-0">Portafolios personales, páginas de presentación y sitios informativos modernos construidos con HTML5, CSS3 y Bootstrap 5.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="cyber-panel cyber-panel-hover p-4 h-100">
+                        <div class="sticker-cyber bg-violet-digital text-white mb-3"><i class="fa-solid fa-object-group me-1"></i> FIGMA UI/UX</div>
+                        <h3 class="font-display h4 fw-bold text-bone">Prototipos & Interfaces UI</h3>
+                        <p class="small text-muted-cyber mb-0">Diseño de pantallas para aplicaciones móviles y web con jerarquía visual clara, microinteracciones y experiencia intuitiva.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="150">
+                    <div class="cyber-panel cyber-panel-hover p-4 h-100">
+                        <div class="sticker-cyber bg-mint text-dark mb-3"><i class="fa-solid fa-bolt me-1"></i> INTERACTIVIDAD JS</div>
+                        <h3 class="font-display h4 fw-bold text-bone">Aplicaciones Web Dinámicas</h3>
+                        <p class="small text-muted-cyber mb-0">Manipulación avanzada del DOM, filtros en tiempo real, simuladores interactivos y validación de formularios en JavaScript.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="cyber-panel cyber-panel-hover p-4 h-100">
+                        <div class="sticker-cyber bg-panel-alt text-cyan-electric border-info mb-3"><i class="fa-solid fa-server me-1"></i> DATOS & CRUD</div>
+                        <h3 class="font-display h4 fw-bold text-bone">Sistemas con Base de Datos</h3>
+                        <p class="small text-muted-cyber mb-0">Estructuración de tablas relacionales SQL e integración con bases de datos NoSQL en la nube para registro y consulta en vivo.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="250">
+                    <div class="cyber-panel cyber-panel-hover p-4 h-100">
+                        <div class="sticker-cyber bg-mint text-dark mb-3"><i class="fa-solid fa-terminal me-1"></i> LÓGICA & POO</div>
+                        <h3 class="font-display h4 fw-bold text-bone">Módulos de Software & Algoritmos</h3>
+                        <p class="small text-muted-cyber mb-0">Desarrollo de lógica de negocio limpia, sistemas de consola o escritorio en Java/Python y automatización de cálculos.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="cyber-panel cyber-panel-hover p-4 h-100">
+                        <div class="sticker-cyber bg-violet-digital text-white mb-3"><i class="fa-solid fa-users-gear me-1"></i> TEAM & HACKATHONS</div>
+                        <h3 class="font-display h4 fw-bold text-bone">Colaboración & Prácticas Junior</h3>
+                        <p class="small text-muted-cyber mb-0">Disponible en Lima y remoto para equipos de desarrollo, proyectos colaborativos universitarios/técnicos y retos de innovación.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         04 / TALLER INTERACTIVO & RUTA DE 2DO CICLO
+         ===================================================================== -->
+    <section id="workshop" class="py-5">
+        <div class="container">
+            <div class="cyber-panel p-4 p-md-5" style="border-color: var(--electric-cyan); box-shadow: 10px 10px 0px var(--digital-violet);" data-aos="fade-up">
+                <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-4">
+                    <div>
+                        <span class="sticker-cyber bg-mint text-dark mb-2 tilt-left">04 // RUTA ACADÉMICA & SANDBOX EN VIVO</span>
+                        <h2 class="font-display h1 fw-bold text-bone mb-1">EXPLORA MI STACK DE 2DO CICLO EN ACCIÓN</h2>
+                        <p class="small text-muted-cyber mb-0">Selecciona una materia o área técnica de mi carrera para ver lo que domino y probar una mini-consola interactiva.</p>
+                    </div>
+                    <span class="font-mono-tech small text-cyan-electric fw-bold"><i class="fa-solid fa-terminal me-1"></i>XIOMARA_2DO_CICLO_LAB</span>
+                </div>
+
+                <div class="row g-4">
+                    <!-- Columna Izquierda: Selector de las 4 Áreas de 2do Ciclo -->
+                    <div class="col-lg-4 d-flex flex-column gap-3">
+                        <button type="button" class="workshop-tab-btn active" data-area="frontend" onclick="switchWorkshopArea('frontend', this)">
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="text-cyan-electric font-mono-tech small">01 // WEB & UI</span>
+                                <i class="fa-solid fa-code text-cyan-electric"></i>
+                            </div>
+                            <div class="fs-5 mt-1">Desarrollo Web Frontend & Bootstrap</div>
+                        </button>
+
+                        <button type="button" class="workshop-tab-btn" data-area="logic" onclick="switchWorkshopArea('logic', this)">
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="text-mint font-mono-tech small">02 // ALGORITMOS</span>
+                                <i class="fa-solid fa-microchip text-mint"></i>
+                            </div>
+                            <div class="fs-5 mt-1">Lógica de Programación & POO</div>
+                        </button>
+
+                        <button type="button" class="workshop-tab-btn" data-area="uiux" onclick="switchWorkshopArea('uiux', this)">
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="text-violet-digital font-mono-tech small">03 // EXPERIENCIA VISUAL</span>
+                                <i class="fa-solid fa-pen-nib text-violet-digital"></i>
+                            </div>
+                            <div class="fs-5 mt-1">Diseño UI/UX & Prototipado Figma</div>
+                        </button>
+
+                        <button type="button" class="workshop-tab-btn" data-area="database" onclick="switchWorkshopArea('database', this)">
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="text-mint font-mono-tech small">04 // PERSISTENCIA</span>
+                                <i class="fa-solid fa-database text-mint"></i>
+                            </div>
+                            <div class="fs-5 mt-1">Bases de Datos SQL & Firestore</div>
+                        </button>
+                    </div>
+
+                    <!-- Columna Derecha: Ruta de Módulos + Consola Sandbox Jugable -->
+                    <div class="col-lg-8">
+                        <div class="bg-panel-alt border border-2 border-slate-cyber p-4 h-100 d-flex flex-column justify-content-between">
+                            <div>
+                                <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 pb-3 mb-3 border-bottom border-2 border-slate-cyber">
+                                    <div>
+                                        <h3 class="font-display h3 fw-bold text-bone mb-0" id="wsTitle">Desarrollo Web Frontend & Bootstrap 5</h3>
+                                        <span class="font-mono-tech small text-cyan-electric" id="wsSubtitle">Construcción de interfaces responsivas y dinámicas</span>
+                                    </div>
+                                    <span class="sticker-cyber bg-violet-digital text-white" id="wsLevelTag">2DO CICLO • ACTIVO</span>
+                                </div>
+
+                                <!-- 3 Módulos de Ruta -->
+                                <div class="row g-2 mb-4" id="wsModulesGrid">
+                                    <!-- Renderizado dinámico -->
+                                </div>
+
+                                <!-- Consola / Mini-Demo Interactiva -->
+                                <div class="sandbox-terminal p-3 mb-4">
+                                    <div class="d-flex justify-content-between align-items-center mb-2">
+                                        <span class="small fw-bold text-mint" id="wsDemoTitle">
+                                            <i class="fa-solid fa-play me-1"></i> SANDBOX EN VIVO
+                                        </span>
+                                        <span class="badge bg-panel text-cyan-electric border border-secondary rounded-0">PRUÉBALO AQUÍ</span>
+                                    </div>
+                                    <div id="wsInteractiveDemoBody">
+                                        <!-- Contenido interactivo dinámico -->
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 pt-2 border-top border-2 border-slate-cyber">
+                                <span class="font-mono-tech small text-muted-cyber">
+                                    <i class="fa-solid fa-graduation-cap text-mint me-1"></i> Diseño y Desarrollo de Software — Lima, Perú
+                                </span>
+                                <button type="button" onclick="transferWorkshopToContact()" class="btn btn-cyber btn-cyber-mint px-4 py-2">
+                                    <i class="fa-solid fa-paper-plane me-2"></i>Conversemos sobre esta Área
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         05 / PORTAFOLIO DE PROYECTOS (GIFS + BASE DE DATOS EN TIEMPO REAL)
+         ===================================================================== -->
+    <section id="portfolio" class="py-5">
+        <div class="container">
+            <div class="row align-items-end g-3 mb-4" data-aos="fade-up">
+                <div class="col-lg-6">
+                    <span class="sticker-cyber bg-cyan-electric text-dark mb-2 tilt-left">05 // PROYECTOS & PRÁCTICAS</span>
+                    <h2 class="font-display display-5 fw-bold text-bone mb-0">PORTAFOLIO DE XIOMARA</h2>
+                </div>
+                <div class="col-lg-6">
+                    <div class="d-flex flex-wrap justify-content-lg-end gap-2">
+                        <button class="filter-tab-cyber active" data-filter="all">Todos</button>
+                        <button class="filter-tab-cyber" data-filter="web">Desarrollo Web</button>
+                        <button class="filter-tab-cyber" data-filter="uiux">UI/UX & Diseño</button>
+                        <button class="filter-tab-cyber" data-filter="logic">Lógica & Juegos</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Barra de estado de Base de Datos + Buscador -->
+            <div class="cyber-panel p-3 mb-4 bg-panel-alt" style="border-color: var(--neon-mint);" data-aos="fade-up">
+                <div class="row g-2 align-items-center">
+                    <div class="col-md-5">
+                        <div class="input-group">
+                            <span class="input-group-text bg-obsidian text-mint border-2 border-slate-cyber rounded-0"><i class="fa-solid fa-magnifying-glass"></i></span>
+                            <input type="text" id="portfolioSearchInput" class="form-control form-control-cyber shadow-none" placeholder="Filtrar proyectos por nombre o tecnología...">
+                        </div>
+                    </div>
+                    <div class="col-md-7 d-flex flex-wrap justify-content-md-end align-items-center gap-3">
+                        <span class="font-mono-tech small fw-bold text-bone">
+                            <span class="live-pulse me-1"></span> <span id="dbProjectTotal" class="text-mint">6</span> Proyectos Sincronizados
+                        </span>
+                        <button class="btn btn-cyber btn-cyber-cyan btn-sm" data-bs-toggle="modal" data-bs-target="#adminDbModal">
+                            <i class="fa-solid fa-plus me-1"></i> Agregar Proyecto a DB
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Grid de Proyectos Renderizado desde Firestore -->
+            <div class="row g-4" id="portfolioCardsContainer">
+                <!-- Render dinámico en JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         06 / MURO DE COMUNIDAD & RECOMENDACIONES EN TIEMPO REAL
+         ===================================================================== -->
+    <section id="testimonials" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <span class="sticker-cyber bg-mint text-dark mb-2 tilt-right">06 // COMUNIDAD & FEEDBACK</span>
+                <h2 class="font-display display-5 fw-bold text-bone">RECOMENDACIONES & COMPAÑEROS DE EQUIPO</h2>
+                <p class="fw-normal text-muted-cyber mb-3">Comentarios verificados en tiempo real de docentes, compañeros de ciclo y colaboradores en Lima. ¡Deja tu mensaje!</p>
+                <button class="btn btn-cyber btn-cyber-violet px-4 py-2" data-bs-toggle="modal" data-bs-target="#newTestimonialModal">
+                    <i class="fa-solid fa-plus-circle me-2"></i>+ Dejar Recomendación
+                </button>
+            </div>
+
+            <div class="row g-4" id="testimonialsContainer">
+                <!-- Render dinámico desde Firestore -->
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         07 / CONTACTO DIRECTO & COLABORACIÓN
+         ===================================================================== -->
+    <section id="contact" class="py-5">
+        <div class="container">
+            <div class="cyber-panel p-4 p-md-5" style="border-color: var(--neon-mint); box-shadow: 10px 10px 0px var(--electric-cyan);" data-aos="fade-up">
+                <div class="row g-5">
+                    <!-- Columna Izquierda -->
+                    <div class="col-lg-5 d-flex flex-column justify-content-between">
+                        <div>
+                            <span class="sticker-cyber bg-mint text-dark mb-3 tilt-left">07 // CONTACTO DIRECTO • LIMA</span>
+                            <h2 class="font-display display-5 fw-bold text-bone mb-3">¿CONSTRUIMOS ALGO GENIAL JUNTOS?</h2>
+                            <p class="text-muted-cyber mb-4">
+                                Escríbeme desde Lima o cualquier lugar para proyectos web junior, colaboración en equipos de desarrollo, prototipos UI/UX o propuestas de prácticas pre-profesionales.
+                            </p>
+
+                            <!-- Caja Colaboración / Código Abierto -->
+                            <div class="p-4 bg-panel-alt border border-2 border-info mb-4" style="box-shadow: 5px 5px 0px var(--digital-violet);">
+                                <div class="font-display fw-bold h5 text-cyan-electric mb-2">
+                                    <i class="fa-solid fa-code-branch text-mint me-2"></i>Proyectos Colaborativos & Web
+                                </div>
+                                <p class="small text-bone mb-0">
+                                    ¿Necesitas una landing page moderna, un prototipo en Figma o sumar a una desarrolladora entusiasta de 2do ciclo a tu proyecto? Envíame un mensaje directo aquí.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="font-mono-tech small fw-bold text-bone">
+                            <div class="d-flex align-items-center gap-3 mb-2">
+                                <span class="bg-mint text-dark d-inline-flex align-items-center justify-content-center" style="width: 38px; height: 38px;">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                </span>
+                                <span>Lima, Perú (Presencial & Remoto)</span>
+                            </div>
+                            <div class="d-flex align-items-center gap-3 mb-2">
+                                <span class="bg-cyan-electric text-dark d-inline-flex align-items-center justify-content-center" style="width: 38px; height: 38px;">
+                                    <i class="fa-solid fa-envelope"></i>
+                                </span>
+                                <span>contacto@xiomaracuya.dev</span>
+                            </div>
+                            <div class="d-flex align-items-center gap-3">
+                                <span class="bg-violet-digital text-white d-inline-flex align-items-center justify-content-center" style="width: 38px; height: 38px;">
+                                    <i class="fa-solid fa-graduation-cap"></i>
+                                </span>
+                                <span>Diseño y Desarrollo de Software — 2do Ciclo</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Columna Derecha: Formulario Conectado a Firestore -->
+                    <div class="col-lg-7">
+                        <div class="p-4 bg-panel-alt border border-2 border-slate-cyber" style="box-shadow: 6px 6px 0px #000000;">
+                            <form id="contactFormCyber">
+                                <div class="mb-3">
+                                    <label for="cName" class="form-label font-mono-tech fw-bold small text-mint">TU NOMBRE / EMPRESA *</label>
+                                    <input type="text" id="cName" class="form-control form-control-cyber py-2" required placeholder="Ej. Camila Torres">
+                                </div>
+
+                                <div class="row g-3 mb-3">
+                                    <div class="col-sm-6">
+                                        <label for="cEmail" class="form-label font-mono-tech fw-bold small text-mint">CORREO ELECTRÓNICO *</label>
+                                        <input type="email" id="cEmail" class="form-control form-control-cyber py-2" required placeholder="nombre@correo.com">
+                                    </div>
+                                    <div class="col-sm-6">
+                                        <label for="cPhone" class="form-label font-mono-tech fw-bold small text-mint">TELÉFONO / WHATSAPP</label>
+                                        <input type="tel" id="cPhone" class="form-control form-control-cyber py-2" placeholder="+51 987 654 321">
+                                    </div>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="cType" class="form-label font-mono-tech fw-bold small text-mint">MOTIVO DE CONTACTO</label>
+                                    <select id="cType" class="form-select form-select-cyber py-2">
+                                        <option value="Desarrollo de Sitio Web / Landing Page">Desarrollo de Sitio Web / Landing Page</option>
+                                        <option value="Propuesta de Prácticas / Colaboración Junior">Propuesta de Prácticas / Colaboración Junior</option>
+                                        <option value="Diseño UI/UX & Prototipo en Figma">Diseño UI/UX & Prototipo en Figma</option>
+                                        <option value="Proyecto de Lógica / Base de Datos">Proyecto de Lógica / Base de Datos</option>
+                                        <option value="Solicitar Plantilla de Portafolio">Solicitar Plantilla de Portafolio</option>
+                                    </select>
+                                </div>
+
+                                <div class="mb-4">
+                                    <label for="cMessage" class="form-label font-mono-tech fw-bold small text-mint">MENSAJE O DETALLE *</label>
+                                    <textarea id="cMessage" rows="4" class="form-control form-control-cyber" required placeholder="Cuéntame sobre tu idea, proyecto o equipo..."></textarea>
+                                </div>
+
+                                <button type="submit" class="btn btn-cyber btn-cyber-mint w-100 py-3 fs-6">
+                                    <i class="fa-solid fa-paper-plane me-2"></i>Enviar Mensaje a Xiomara
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         FOOTER CYBER-EDITORIAL
+         ===================================================================== -->
+    <footer class="bg-panel border-top border-2 border-slate-cyber py-4 mt-5">
+        <div class="container">
+            <div class="d-flex flex-column flex-md-row align-items-center justify-content-between gap-3 font-mono-tech small">
+                <div class="d-flex align-items-center gap-2">
+                    <span class="bg-mint text-dark fw-bold px-2 py-1">XC</span>
+                    <span class="fw-bold text-bone">XIOMARA CUYA • LIMA, PERÚ</span>
+                </div>
+
+                <p class="mb-0 text-center text-muted-cyber">
+                    2026 © Xiomara Cuya — Diseño y Desarrollo de Software (2do Ciclo).
+                </p>
+
+                <div class="d-flex align-items-center gap-3">
+                    <a href="#hero" class="text-cyan-electric text-decoration-none">Inicio</a>
+                    <span class="text-muted-cyber">•</span>
+                    <a href="#portfolio" class="text-cyan-electric text-decoration-none">Proyectos</a>
+                    <span class="text-muted-cyber">•</span>
+                    <a href="#" class="text-mint text-decoration-none fw-bold" data-bs-toggle="modal" data-bs-target="#adminDbModal">Studio Admin DB</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- =====================================================================
+         MODALES BOOTSTRAP 5.3 (DETALLE PROYECTO, TESTIMONIO, CV, ADMIN DB)
+         ===================================================================== -->
+
+    <!-- MODAL 1: FICHA DE PROYECTO -->
+    <div class="modal fade" id="projectModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content rounded-0 border border-2 border-info bg-panel text-bone" style="box-shadow: 10px 10px 0px var(--digital-violet);">
+                <div class="modal-header bg-panel-alt border-bottom border-2 border-slate-cyber">
+                    <div>
+                        <span id="mProjCat" class="badge bg-mint text-dark font-mono-tech rounded-0 mb-1">CATEGORÍA</span>
+                        <h5 class="modal-title font-display fw-bold text-bone" id="mProjTitle">Título del Proyecto</h5>
+                    </div>
+                    <button type="button" class="btn-close btn-close-white shadow-none" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body p-4">
+                    <div class="border border-2 border-slate-cyber mb-3 overflow-hidden bg-obsidian" style="height: 300px;">
+                        <img id="mProjImg" src="" alt="Proyecto Xiomara Cuya" class="w-100 h-100 object-fit-cover">
+                    </div>
+                    <p id="mProjDesc" class="text-bone mb-3"></p>
+                    <div class="d-flex flex-wrap justify-content-between align-items-center pt-3 border-top border-2 border-slate-cyber gap-2">
+                        <span class="font-mono-tech fw-bold text-cyan-electric small" id="mProjTech"></span>
+                        <a href="#contact" onclick="bootstrap.Modal.getInstance(document.getElementById('projectModal')).hide()" class="btn btn-cyber btn-cyber-mint btn-sm px-3 py-2">
+                            Conectar por este Proyecto
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL 2: AGREGAR RECOMENDACIÓN EN VIVO -->
+    <div class="modal fade" id="newTestimonialModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content rounded-0 border border-2 border-primary bg-panel text-bone" style="box-shadow: 10px 10px 0px var(--neon-mint);">
+                <div class="modal-header bg-violet-digital text-white border-bottom border-2 border-dark">
+                    <h5 class="modal-title font-display fw-bold">+ DEJAR RECOMENDACIÓN A XIOMARA</h5>
+                    <button type="button" class="btn-close btn-close-white shadow-none" data-bs-dismiss="modal"></button>
+                </div>
+                <form id="testimonialFormCyber">
+                    <div class="modal-body p-4">
+                        <div class="mb-3">
+                            <label class="form-label font-mono-tech fw-bold small text-mint">TU NOMBRE *</label>
+                            <input type="text" id="tNameInput" class="form-control form-control-cyber" required placeholder="Ej. Valeria Mendoza">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label font-mono-tech fw-bold small text-mint">ROL O RELACIÓN *</label>
+                            <input type="text" id="tRoleInput" class="form-control form-control-cyber" required placeholder="Ej. Compañera de 2do Ciclo / Docente / Cliente">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label font-mono-tech fw-bold small text-mint">CALIFICACIÓN</label>
+                            <div class="star-picker fs-3 text-mint" id="tStarPicker">
+                                <i class="fa-solid fa-star" data-star="1"></i>
+                                <i class="fa-solid fa-star" data-star="2"></i>
+                                <i class="fa-solid fa-star" data-star="3"></i>
+                                <i class="fa-solid fa-star" data-star="4"></i>
+                                <i class="fa-solid fa-star" data-star="5"></i>
+                            </div>
+                            <input type="hidden" id="tRatingInput" value="5">
+                        </div>
+                        <div class="mb-2">
+                            <label class="form-label font-mono-tech fw-bold small text-mint">MENSAJE *</label>
+                            <textarea id="tCommentInput" rows="3" class="form-control form-control-cyber" required placeholder="Escribe tu comentario sobre el trabajo de Xiomara..."></textarea>
+                        </div>
+                    </div>
+                    <div class="modal-footer border-top border-2 border-slate-cyber">
+                        <button type="button" class="btn btn-cyber btn-cyber-ghost btn-sm" data-bs-dismiss="modal">Cerrar</button>
+                        <button type="submit" class="btn btn-cyber btn-cyber-mint btn-sm px-4">Publicar en DB</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL 3: CURRÍCULUM VITAE DE XIOMARA CUYA + DESCARGA -->
+    <div class="modal fade" id="cvModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg modal-dialog-scrollable">
+            <div class="modal-content rounded-0 border border-2 border-success bg-panel text-bone" style="box-shadow: 10px 10px 0px var(--electric-cyan);">
+                <div class="modal-header bg-obsidian text-mint border-bottom border-2 border-slate-cyber">
+                    <h5 class="modal-title font-display fw-bold">CURRÍCULUM VITAE // XIOMARA CUYA</h5>
+                    <button type="button" class="btn-close btn-close-white shadow-none" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body p-4" id="cvPosterPrint">
+                    <div class="p-3 bg-panel-alt border border-2 border-info mb-4 d-flex flex-wrap justify-content-between align-items-center gap-2">
+                        <div>
+                            <h2 class="font-display fw-bold text-bone mb-0">XIOMARA CUYA</h2>
+                            <div class="font-mono-tech fw-bold text-mint small">ESTUDIANTE DE DISEÑO Y DESARROLLO DE SOFTWARE — 2DO CICLO</div>
+                        </div>
+                        <div class="font-mono-tech small text-cyan-electric fw-bold text-md-end">
+                            <div>Lima, Perú</div>
+                            <div>contacto@xiomaracuya.dev</div>
+                            <div>xiomaracuya.dev</div>
+                        </div>
+                    </div>
+
+                    <h5 class="font-display fw-bold text-mint border-bottom border-2 border-slate-cyber pb-1">PERFIL PROFESIONAL & ACADÉMICO</h5>
+                    <p class="small text-bone mb-4">
+                        Estudiante destacada de 2do ciclo de la carrera de Diseño y Desarrollo de Software en Lima, Perú. Enfocado en el desarrollo web frontend moderno, lógica de programación orientada a objetos, diseño de interfaces UI/UX y modelado de bases de datos relacionales y en la nube. Proactiva, creativa y orientada a soluciones limpias.
+                    </p>
+
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <div class="p-3 bg-obsidian border border-2 border-slate-cyber h-100">
+                                <h6 class="font-display fw-bold text-cyan-electric">HABILIDADES TÉCNICAS</h6>
+                                <ul class="small text-bone ps-3 mb-0">
+                                    <li><strong>Frontend Web:</strong> HTML5, CSS3, Bootstrap 5, JavaScript ES6+.</li>
+                                    <li><strong>Programación:</strong> Algoritmos, Java, Python, Lógica POO.</li>
+                                    <li><strong>Diseño UI/UX:</strong> Figma, Wireframing, Sistemas de Diseño.</li>
+                                    <li><strong>Bases de Datos:</strong> Modelado DER, SQL, MySQL, Firebase Firestore.</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="p-3 bg-obsidian border border-2 border-slate-cyber h-100">
+                                <h6 class="font-display fw-bold text-violet-digital">FORMACIÓN & PROYECTOS</h6>
+                                <ul class="small text-bone ps-3 mb-0">
+                                    <li><strong>Carrera:</strong> Diseño y Desarrollo de Software (2do Ciclo en curso).</li>
+                                    <li><strong>Proyectos:</strong> +12 desarrollos web, prototipos UI/UX y sistemas CRUD.</li>
+                                    <li><strong>Disponibilidad:</strong> Proyectos web freelance, equipos ágiles y prácticas.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer border-top border-2 border-slate-cyber bg-obsidian">
+                    <button type="button" onclick="downloadCvTxt()" class="btn btn-cyber btn-cyber-ghost btn-sm px-3">
+                        <i class="fa-solid fa-file-lines me-1 text-cyan-electric"></i> Descargar .TXT
+                    </button>
+                    <button type="button" onclick="window.print()" class="btn btn-cyber btn-cyber-mint btn-sm px-4">
+                        <i class="fa-solid fa-print me-1"></i> Imprimir / Guardar PDF
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL 4: GESTIONAR DB / STUDIO ADMIN (CRUD COMPLETO EN TIEMPO REAL) -->
+    <div class="modal fade" id="adminDbModal" tabindex="-1" aria-hidden="true">
+<!-- ... existing code ... -->
+                                                    <label class="form-label font-mono-tech small fw-bold text-bone">CATEGORÍA</label>
+                                                    <select id="pNewCat" class="form-select form-select-sm form-select-cyber">
+                                                        <option value="web">Desarrollo Web</option>
+                                                        <option value="uiux">UI/UX & Diseño</option>
+                                                        <option value="logic">Lógica & Juegos</option>
+                                                    </select>
+                                                </div>
+                                                <div class="col-6">
+<!-- ... existing code ... -->
+                    <!-- Pestañas Admin -->
+                    <ul class="nav nav-pills gap-2 mb-4" role="tablist">
+                        <li class="nav-item">
+                            <button class="filter-tab-cyber active" data-bs-toggle="pill" data-bs-target="#adminTabProjects" type="button">
+                                <i class="fa-solid fa-folder-plus me-1"></i> Proyectos Portafolio
+                            </button>
+                        </li>
+                        <li class="nav-item">
+                            <button class="filter-tab-cyber" data-bs-toggle="pill" data-bs-target="#adminTabMessages" type="button">
+                                <i class="fa-solid fa-inbox me-1"></i> Bandeja Mensajes (<span id="tabMsgCount">0</span>)
+                            </button>
+                        </li>
+                        <li class="nav-item">
+                            <button class="filter-tab-cyber" data-bs-toggle="pill" data-bs-target="#adminTabReviews" type="button">
+                                <i class="fa-solid fa-star me-1"></i> Recomendaciones
+                            </button>
+                        </li>
+                    </ul>
+
+                    <div class="tab-content">
+<!-- ... existing code ... -->
+        document.querySelectorAll('.lab-mode-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.lab-mode-btn').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                labMode = btn.dataset.labMode;
+                const hint = document.getElementById('canvasHintText');
+                if (labMode === 'cad3d') hint.innerHTML = '<i class="fa-solid fa-cube me-1"></i> Mueve el mouse para rotar la malla geométrica 3D';
+                if (labMode === 'webcode') hint.innerHTML = '<i class="fa-solid fa-code me-1"></i> Haz clic para generar partículas HTML5/JS';
+                if (labMode === 'pixelgame') {
+                    hint.innerHTML = '<i class="fa-solid fa-gamepad me-1"></i> Mueve el mouse para atrapar bloques neón';
+                    gameStars = Array.from({ length: 6 }, () => ({
+                        x: Math.random() * canvas.width,
+                        y: Math.random() * -200,
+                        speed: 2 + Math.random() * 2.5
+                    }));
+                }
+            });
+        });
+
+        const cubeVerts = [
+            [-1,-1,-1],[1,-1,-1],[1,1,-1],[-1,1,-1],
+            [-1,-1,1],[1,-1,1],[1,1,1],[-1,1,1]
+        ];
+        const cubeEdges = [
+            [0,1],[1,2],[2,3],[3,0],
+            [4,5],[5,6],[6,7],[7,4],
+            [0,4],[1,5],[2,6],[3,7],
+            [0,6],[1,7]
+        ];
+
+        const codeSnippets = ['<html>', 'Bootstrap 5.3', 'Firestore.onSnapshot()', 'Figma UI/UX', 'Java & Python POO', 'xiomaraDev = true;'];
+
+        function animateLab() {
+            const w = canvas.width;
+            const h = canvas.height;
+            ctx.clearRect(0, 0, w, h);
+
+            ctx.strokeStyle = 'rgba(0, 217, 245, 0.08)';
+            ctx.lineWidth = 1;
+            for (let gx = 0; gx < w; gx += 28) {
+                ctx.beginPath(); ctx.moveTo(gx, 0); ctx.lineTo(gx, h); ctx.stroke();
+            }
+            for (let gy = 0; gy < h; gy += 28) {
+                ctx.beginPath(); ctx.moveTo(0, gy); ctx.lineTo(w, gy); ctx.stroke();
+            }
+
+            if (labMode === 'cad3d') {
+                angleY += 0.015 + (mouseX - 0.5) * 0.05;
+                angleX += 0.01 + (mouseY - 0.5) * 0.05;
+                const scale = Math.min(w, h) * 0.24;
+
+                const projected = cubeVerts.map(([x, y, z]) => {
+                    let x1 = x * Math.cos(angleY) - z * Math.sin(angleY);
+                    let z1 = z * Math.cos(angleY) + x * Math.sin(angleY);
+                    let y2 = y * Math.cos(angleX) - z1 * Math.sin(angleX);
+                    let z2 = z1 * Math.cos(angleX) + y * Math.sin(angleX);
+                    const fov = 3.5 / (3.5 + z2);
+                    return [w / 2 + x1 * scale * fov, h / 2 + y2 * scale * fov];
+                });
+
+                ctx.strokeStyle = '#00F5A0';
+                ctx.lineWidth = 2.4;
+                cubeEdges.forEach(([a, b]) => {
+                    ctx.beginPath();
+                    ctx.moveTo(projected[a][0], projected[a][1]);
+                    ctx.lineTo(projected[b][0], projected[b][1]);
+                    ctx.stroke();
+                });
+
+                projected.forEach(([px, py], i) => {
+                    ctx.fillStyle = i % 2 === 0 ? '#00D9F5' : '#8B5CF6';
+                    ctx.fillRect(px - 5, py - 5, 10, 10);
+                    ctx.strokeStyle = '#F4F6FB';
+                    ctx.strokeRect(px - 5, py - 5, 10, 10);
+                });
+
+                ctx.fillStyle = '#00D9F5';
+                ctx.font = 'bold 11px "JetBrains Mono", monospace';
+                ctx.fillText(`XIOMARA_3D_LIMA // X:${angleX.toFixed(1)} Y:${angleY.toFixed(1)}`, 14, 22);
+            } else if (labMode === 'webcode') {
+<!-- ... existing code ... -->
+        // =====================================================================
+        // 3. TALLER INTERACTIVO DE 2DO CICLO (FRONTEND / LÓGICA / UI-UX / DB)
+        // =====================================================================
+        let activeWorkshopKey = 'frontend';
+
+        const workshopCatalog = {
+            frontend: {
+                title: 'Desarrollo Web Frontend & Bootstrap 5',
+                subtitle: 'Construcción de interfaces responsivas y dinámicas en 2do Ciclo',
+                levelTag: '2DO CICLO • FRONTEND',
+                contactSubject: 'Desarrollo de Sitio Web / Landing Page',
+                modules: [
+                    { step: 'BLOQUE 01', name: 'HTML5 Semántico & CSS3', desc: 'Estructura limpia, Flexbox, Grid y diseño adaptable.' },
+                    { step: 'BLOQUE 02', name: 'Bootstrap 5.3 Responsivo', desc: 'Componentes modulares, modales y rejillas multi-dispositivo.' },
+                    { step: 'BLOQUE 03', name: 'JavaScript & DOM Dinámico', desc: 'Eventos, filtros instantáneos e interactividad fluida.' }
+                ],
+                demoTitle: 'SANDBOX EN VIVO: INSPECTOR DE COMPONENTE UI',
+                renderDemo: () => `
+                    <div class="row g-2 align-items-center">
+                        <div class="col-md-6">
+                            <label class="small text-muted-cyber d-block mb-1">Texto del Botón Web:</label>
+                            <input type="text" id="demoWebBtnText" value="Ver Proyectos de Xiomara" class="form-control form-control-sm form-control-cyber" oninput="runWebSandbox()">
+                        </div>
+                        <div class="col-md-6">
+                            <label class="small text-muted-cyber d-block mb-1">Estilo de Acento:</label>
+                            <select id="demoWebBtnColor" class="form-select form-select-sm form-select-cyber" onchange="runWebSandbox()">
+                                <option value="btn-cyber-mint">Verde Menta Neón (#00F5A0)</option>
+                                <option value="btn-cyber-cyan">Cian Eléctrico (#00D9F5)</option>
+                                <option value="btn-cyber-violet">Violeta Digital (#8B5CF6)</option>
+                            </select>
+                        </div>
+                        <div class="col-12 mt-2 d-flex flex-wrap justify-content-between align-items-center gap-2 p-2 bg-panel border border-secondary">
+                            <code class="small text-cyan-electric" id="demoWebCodeOut">&lt;button class="btn btn-cyber-mint"&gt;Ver Proyectos de Xiomara&lt;/button&gt;</code>
+                            <button type="button" id="demoWebLiveBtn" class="btn btn-cyber btn-cyber-mint btn-sm">Ver Proyectos de Xiomara</button>
+                        </div>
+                    </div>
+                `
+            },
+            logic: {
+                title: 'Lógica de Programación, Algoritmos & POO',
+                subtitle: 'Fundamentos de ingeniería de software en Java, Python y JavaScript',
+                levelTag: '2DO CICLO • ALGORITMOS',
+                contactSubject: 'Proyecto de Lógica / Base de Datos',
+                modules: [
+                    { step: 'BLOQUE 01', name: 'Estructuras & Algoritmos', desc: 'Condicionales, bucles, arreglos y optimización lógica.' },
+                    { step: 'BLOQUE 02', name: 'Programación Orientada a Objetos', desc: 'Clases, encapsulamiento, herencia y polimorfismo.' },
+                    { step: 'BLOQUE 03', name: 'Resolución de Casos Reales', desc: 'Modelado de sistemas académicos y lógica de negocio.' }
+                ],
+                demoTitle: 'SIMULADOR EN VIVO: CALCULADORA DE PROMEDIO ACADÉMICO (POO)',
+                renderDemo: () => `
+                    <div class="row g-2 align-items-center">
+                        <div class="col-md-4">
+                            <label class="small text-muted-cyber d-block mb-1">Evaluación Continua (0-20):</label>
+                            <input type="number" id="demoLogicEc" value="18" min="0" max="20" class="form-control form-control-sm form-control-cyber" oninput="runLogicSandbox()">
+                        </div>
+                        <div class="col-md-4">
+                            <label class="small text-muted-cyber d-block mb-1">Proyecto Final (0-20):</label>
+                            <input type="number" id="demoLogicProj" value="19" min="0" max="20" class="form-control form-control-sm form-control-cyber" oninput="runLogicSandbox()">
+                        </div>
+                        <div class="col-md-4">
+                            <label class="small text-muted-cyber d-block mb-1">Estado Algoritmo:</label>
+                            <div id="demoLogicResult" class="p-1 px-2 bg-mint text-dark fw-bold text-center small">PROMEDIO: 18.5 • APROBADO</div>
+                        </div>
+                    </div>
+                `
+            },
+            uiux: {
+                title: 'Diseño UI/UX & Prototipado Interactivo',
+                subtitle: 'Arquitectura visual, experiencia de usuario y sistemas de color en Figma',
+                levelTag: '2DO CICLO • DISEÑO UI/UX',
+                contactSubject: 'Diseño UI/UX & Prototipo en Figma',
+                modules: [
+                    { step: 'BLOQUE 01', name: 'Wireframes & Arquitectura', desc: 'Bocetado de flujos de usuario y estructura funcional.' },
+                    { step: 'BLOQUE 02', name: 'Tipografía & Teoría del Color', desc: 'Contraste accesible, jerarquía visual y estética moderna.' },
+                    { step: 'BLOQUE 03', name: 'Prototipos Navegables Figma', desc: 'Componentes reutilizables y pruebas de usabilidad.' }
+                ],
+                demoTitle: 'SELECTOR DE PALETA DE DISEÑO UI/UX',
+                renderDemo: () => `
+                    <div class="d-flex flex-wrap align-items-center justify-content-between gap-2">
+                        <div class="d-flex gap-2">
+                            <button type="button" class="btn btn-sm border-2 border-dark rounded-0 fw-bold" style="background:#00F5A0; color:#090B10;" onclick="pickStudioColor('#00F5A0', 'Verde Menta Neón — Acciones Principales & Éxito')">#00F5A0</button>
+                            <button type="button" class="btn btn-sm border-2 border-dark rounded-0 fw-bold" style="background:#00D9F5; color:#090B10;" onclick="pickStudioColor('#00D9F5', 'Cian Eléctrico — Navegación & Destacados')">#00D9F5</button>
+                            <button type="button" class="btn btn-sm border-2 border-dark rounded-0 fw-bold" style="background:#8B5CF6; color:#FFFFFF;" onclick="pickStudioColor('#8B5CF6', 'Violeta Digital — Creatividad & Interacción')">#8B5CF6</button>
+                        </div>
+                        <div id="demoAdobeSwatchInfo" class="small text-mint fw-bold">
+                            Haz clic en una muestra HEX para inspeccionar su rol en UI/UX
+                        </div>
+                    </div>
+                `
+            },
+            database: {
+                title: 'Bases de Datos Relacionales SQL & Nube NoSQL',
+                subtitle: 'Modelado Entidad-Relación, consultas estructuradas y sincronización en vivo',
+                levelTag: '2DO CICLO • DATOS',
+                contactSubject: 'Proyecto de Lógica / Base de Datos',
+                modules: [
+                    { step: 'BLOQUE 01', name: 'Modelado Entidad-Relación', desc: 'Tablas, claves primarias/foráneas y normalización.' },
+                    { step: 'BLOQUE 02', name: 'Consultas SQL & MySQL', desc: 'SELECT, JOIN, filtros y gestión íntegra de registros.' },
+                    { step: 'BLOQUE 03', name: 'Firebase Firestore Realtime', desc: 'Colecciones en la nube y actualización instantánea.' }
+                ],
+                demoTitle: 'GENERADOR DE CONSULTA SQL EN VIVO',
+                renderDemo: () => `
+                    <div class="row g-2 align-items-center">
+                        <div class="col-md-5">
+                            <label class="small text-muted-cyber d-block mb-1">Tabla de Destino:</label>
+                            <select id="demoSqlTable" class="form-select form-select-sm form-select-cyber" onchange="runSqlSandbox()">
+                                <option value="estudiantes_2do_ciclo">estudiantes_2do_ciclo</option>
+                                <option value="proyectos_portafolio">proyectos_portafolio</option>
+                                <option value="mensajes_contacto">mensajes_contacto</option>
+                            </select>
+                        </div>
+                        <div class="col-md-7">
+                            <label class="small text-muted-cyber d-block mb-1">Sentencia SQL Generada:</label>
+                            <div id="demoSqlQueryOut" class="p-2 bg-panel border border-secondary small text-cyan-electric">
+                                SELECT id, nombre, carrera FROM estudiantes_2do_ciclo WHERE ciudad = 'Lima';
+                            </div>
+                        </div>
+                    </div>
+                `
+            }
+        };
+
+        window.switchWorkshopArea = function(key, btnEl) {
+            activeWorkshopKey = key;
+            document.querySelectorAll('.workshop-tab-btn').forEach(b => b.classList.remove('active'));
+            if (btnEl) btnEl.classList.add('active');
+
+            const data = workshopCatalog[key];
+            document.getElementById('wsTitle').textContent = data.title;
+            document.getElementById('wsSubtitle').textContent = data.subtitle;
+            document.getElementById('wsLevelTag').textContent = data.levelTag;
+            document.getElementById('wsDemoTitle').innerHTML = `<i class="fa-solid fa-play me-1"></i> ${data.demoTitle}`;
+
+            document.getElementById('wsModulesGrid').innerHTML = data.modules.map(m => `
+                <div class="col-md-4">
+                    <div class="p-2.5 p-3 bg-obsidian border border-2 border-slate-cyber h-100">
+                        <span class="font-mono-tech text-cyan-electric fw-bold" style="font-size: 0.7rem;">${m.step}</span>
+                        <h6 class="font-display fw-bold text-bone mt-1 mb-1">${m.name}</h6>
+                        <p class="small text-muted-cyber mb-0" style="font-size: 0.78rem;">${m.desc}</p>
+                    </div>
+                </div>
+            `).join('');
+
+            document.getElementById('wsInteractiveDemoBody').innerHTML = data.renderDemo();
+        };
+
+        window.runLogicSandbox = function() {
+            const ec = parseFloat(document.getElementById('demoLogicEc').value) || 0;
+            const proj = parseFloat(document.getElementById('demoLogicProj').value) || 0;
+            const avg = ((ec + proj) / 2).toFixed(1);
+            const resEl = document.getElementById('demoLogicResult');
+            if (avg >= 13) {
+                resEl.className = 'p-1 px-2 bg-mint text-dark fw-bold text-center small';
+                resEl.textContent = `PROMEDIO: ${avg} • APROBADO`;
+            } else {
+                resEl.className = 'p-1 px-2 bg-violet-digital text-white fw-bold text-center small';
+                resEl.textContent = `PROMEDIO: ${avg} • EN REFUERZO`;
+            }
+        };
+
+        window.runWebSandbox = function() {
+            const txt = document.getElementById('demoWebBtnText').value || 'Botón';
+            const cls = document.getElementById('demoWebBtnColor').value;
+            const btn = document.getElementById('demoWebLiveBtn');
+            btn.className = `btn btn-cyber ${cls} btn-sm`;
+            btn.textContent = txt;
+            document.getElementById('demoWebCodeOut').textContent = `<button class="btn ${cls}">${txt}</button>`;
+        };
+
+        window.runSqlSandbox = function() {
+            const tbl = document.getElementById('demoSqlTable').value;
+            document.getElementById('demoSqlQueryOut').textContent =
+                `SELECT * FROM ${tbl} WHERE sede = 'Lima' ORDER BY fecha_registro DESC;`;
+        };
+
+        window.pickStudioColor = function(hex, label) {
+            const info = document.getElementById('demoAdobeSwatchInfo');
+            info.style.color = hex;
+            info.textContent = `${hex} → ${label}`;
+        };
+
+        window.transferWorkshopToContact = function() {
+            const data = workshopCatalog[activeWorkshopKey];
+            document.getElementById('cType').value = data.contactSubject;
+            document.getElementById('cMessage').value =
+                `Hola Xiomara, vi tu portafolio de 2do ciclo y me gustaría conversar contigo sobre: ${data.title}.`;
+            document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+            showCyberToast(`¡Tema "${data.title}" cargado en Contacto!`);
+        };
+
+        // Inicializar primer módulo del taller
+        switchWorkshopArea('frontend', document.querySelector('.workshop-tab-btn.active'));
+
+        // =====================================================================
+        // 4. PROYECTOS DE XIOMARA CUYA + RECOMENDACIONES + FIRESTORE REALTIME
+        // =====================================================================
+        const seedProjectsData = [
+            {
+                title: 'Sistema Web de Gestión Académica',
+                category: 'web',
+                categoryLabel: 'Desarrollo Web',
+                tech: 'HTML5 / Bootstrap 5 / JS',
+                desc: 'Aplicación web responsiva diseñada en 2do ciclo para organizar horarios, cursos, notas y entregas de estudiantes en Lima.',
+                img: 'https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExaG5tNXF4dDJ2eXN6Z2N4b3R2cWN2eGx5dGJwM3l1Y2R6ZnN4cGZ4eCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/26tn33aiTi1jkl6H6/giphy.gif',
+                fallbackImg: 'https://images.unsplash.com/photo-1547658719-da2b51169166?auto=format&fit=crop&w=800&q=80',
+                likes: 24,
+                order: 1
+            },
+            {
+                title: 'Rediseño UI/UX App Movilidad Lima',
+                category: 'uiux',
+                categoryLabel: 'UI/UX & Diseño',
+                tech: 'Figma / Design System',
+                desc: 'Prototipo interactivo móvil enfocado en mejorar la experiencia de rutas de transporte urbano en Lima con modo nocturno.',
+                img: 'https://images.unsplash.com/photo-1626785774573-4b799315345d?auto=format&fit=crop&w=800&q=80',
+                fallbackImg: 'https://images.unsplash.com/photo-1626785774573-4b799315345d?auto=format&fit=crop&w=800&q=80',
+                likes: 19,
+                order: 2
+            },
+            {
+                title: 'Arcade Cyber-Runner en Canvas JS',
+                category: 'logic',
+                categoryLabel: 'Lógica & Juegos',
+                tech: 'JavaScript / Canvas 2D / POO',
+                desc: 'Mini-juego interactivo programado desde cero aplicando lógica orientada a objetos, detección de colisiones y puntaje en vivo.',
+                img: 'https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbW50bW45a2F1OGd2OXZ3eXR2cWN2eGx5dGJwM3l1Y2R6ZnN4cGZ4eCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/3o7TKSjRrfIPjeiVyM/giphy.gif',
+                fallbackImg: 'https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=800&q=80',
+                likes: 31,
+                order: 3
+            },
+            {
+                title: 'Dashboard de Inventario & Ventas SQL',
+                category: 'web',
+                categoryLabel: 'Desarrollo Web',
+                tech: 'SQL / MySQL / JavaScript',
+                desc: 'Interfaz web conectada a modelo relacional para registro de productos, control de stock y filtrado dinámico en tiempo real.',
+                img: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80',
+                fallbackImg: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80',
+                likes: 22,
+                order: 4
+            },
+            {
+                title: 'Landing Page Creativa & Microinteracciones',
+                category: 'uiux',
+                categoryLabel: 'UI/UX & Diseño',
+                tech: 'CSS3 / Bootstrap / AOS',
+                desc: 'Página web promocional de alto impacto visual con animaciones al hacer scroll, tipografía editorial y adaptación móvil.',
+                img: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80',
+                fallbackImg: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80',
+                likes: 18,
+                order: 5
+            },
+            {
+                title: 'Simulador de Algoritmos & Estructuras',
+                category: 'logic',
+                categoryLabel: 'Lógica & Juegos',
+                tech: 'Java / Python / Lógica',
+                desc: 'Proyecto académico de 2do ciclo que visualiza ordenamientos, validaciones y cálculos de rendimiento paso a paso.',
+                img: 'https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbW50bW45a2F1OGd2OXZ3eXR2cWN2eGx5dGJwM3l1Y2R6ZnN4cGZ4eCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/l0HlNaQ6gWfllcjDO/giphy.gif',
+                fallbackImg: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80',
+                likes: 27,
+                order: 6
+            }
+        ];
+
+        const seedTestimonialsData = [
+            {
+                name: 'Valeria Mendoza',
+                role: 'Compañera de Equipo • 2do Ciclo Lima',
+                rating: 5,
+                comment: 'Trabajar con Xiomara en los proyectos de desarrollo web es genial. Siempre aporta ideas creativas en UI/UX y organiza súper bien el código en Bootstrap y JavaScript.',
+                order: 1
+            },
+            {
+                name: 'Ing. Roberto Chávez',
+                role: 'Docente de Programación & Base de Datos',
+                rating: 5,
+                comment: 'Xiomara destaca en 2do ciclo por su dedicación y curiosidad técnica. Sus entregas combinan una lógica bien estructurada con interfaces muy cuidadas.',
+                order: 2
+            },
+            {
+                name: 'Diego Fernández',
+                role: 'Colaborador Proyecto Web • Lima',
+                rating: 5,
+                comment: 'Nos apoyó con el prototipo en Figma y la maquetación responsiva de nuestra landing page. Muy responsable, rápida para aprender y atenta a cada detalle.',
+                order: 3
+            }
+        ];
+
+        let projectsState = seedProjectsData.map((p, i) => ({ id: 'local-p-' + i, ...p }));
+        let testimonialsState = seedTestimonialsData.map((t, i) => ({ id: 'local-t-' + i, ...t }));
+        let messagesState = [];
+        let activeFilter = 'all';
+        let activeSearch = '';
+
+        let db = null;
+        let auth = null;
+        let currentUser = null;
+        const appId = typeof __app_id !== 'undefined' ? __app_id : 'xiomara-cuya-software-2do-ciclo';
+
+        async function bootstrapDatabase() {
+<!-- ... existing code ... -->
+                let alertMsg = `¡Gracias ${name}! Tu mensaje para Xiomara Cuya fue guardado en la base de datos.`;
+                if (type.includes('Plantilla')) {
+                    alertMsg = `¡Gracias ${name}! Solicitud de plantilla registrada correctamente.`;
+                }
+                showCyberToast(alertMsg);
+                e.target.reset();
+            } catch (err) {
+                console.error(err);
+                showCyberToast('Error al enviar el mensaje.');
+            }
+        });
+
+        document.getElementById('adminCreateProjectForm').addEventListener('submit', async (e) => {
+<!-- ... existing code ... -->
+        window.downloadCvTxt = function() {
+            const cvContent = `====================================================
+XIOMARA CUYA — DISEÑO Y DESARROLLO DE SOFTWARE (2DO CICLO)
+====================================================
+Ubicación: Lima, Perú (Presencial & Remoto)
+Contacto: contacto@xiomaracuya.dev | Web: xiomaracuya.dev
+
+PERFIL:
+Estudiante destacada de 2do ciclo de Diseño y Desarrollo de Software en Lima, Perú.
+Apasionada por el desarrollo web frontend moderno, lógica de programación orientada a objetos, diseño UI/UX y bases de datos SQL/NoSQL.
+
+4 PILARES DE FORMACIÓN:
+1. Desarrollo Web Frontend (HTML5 / CSS3 / Bootstrap 5 / JavaScript)
+2. Lógica & Programación (Algoritmos / Java / Python / POO)
+3. Diseño UI/UX & Prototipado (Figma / Wireframes / Sistemas Visuales)
+4. Bases de Datos & Modelado (DER / SQL / MySQL / Firebase Firestore)
+
+PROYECTOS & EXPERIENCIA ACADÉMICA:
+- Sistema Web de Gestión Académica Responsivo
+- Rediseño UI/UX App de Movilidad Urbana en Lima
+- Arcade Cyber-Runner en Canvas JavaScript
+- Dashboard de Inventario & Ventas con SQL
+====================================================`;
+            const blob = new Blob([cvContent], { type: 'text/plain;charset=utf-8' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'CV_Xiomara_Cuya_Software_2doCiclo_2026.txt';
+            a.click();
+            URL.revokeObjectURL(url);
+            showCyberToast('CV de Xiomara Cuya descargado en formato .TXT');
+        };
+
+        window.showCyberToast = function(msg) {
+<!-- ... existing code ... -->
